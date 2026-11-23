@@ -7,7 +7,7 @@ import { apiGET, apiPOST, apiPUT, apiDELETE } from '../../../utils/apiHelper';
  * one place means the UI components don't hard-code paths and the API surface
  * can change in a single spot.
  *
- * Backend routes (see dan-api documentnotes module):
+ * Backend routes (see dan-api commitModule):
  *   GET    /v1/documentnotes/:documentId  -> list active notes for a document
  *   POST   /v1/documentnotes/             -> add a note
  *   PUT    /v1/documentnotes/:noteId      -> edit a note's body
